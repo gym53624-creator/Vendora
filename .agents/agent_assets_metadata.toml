@@ -1,0 +1,38 @@
+uploads = []
+outputs = []
+
+[[generated]]
+id = "1gXcszsv6PuHt-0Q_NeS3"
+uri = "file://artifacts/novaforge-studios/src/assets/images/portfolio-restaurant.png"
+type = "image"
+title = "Luxury Restaurant Website Preview"
+
+[[generated]]
+id = "WYOWMbHp63H3Jf-sfrXGB"
+uri = "file://artifacts/novaforge-studios/src/assets/images/portfolio-realestate.png"
+type = "image"
+title = "Real Estate Agency Website Preview"
+
+[[generated]]
+id = "vl1pbrN3jL8_lTKWdBO6f"
+uri = "file://artifacts/novaforge-studios/src/assets/images/portfolio-dental.png"
+type = "image"
+title = "Dental Clinic Website Preview"
+
+[[generated]]
+id = "5AfPTnE815ISSGYGxXZjr"
+uri = "file://artifacts/novaforge-studios/src/assets/images/portfolio-fashion.png"
+type = "image"
+title = "Fashion Brand Store Preview"
+
+[[generated]]
+id = "ZgrhGQjho_T8Q8a1zX3d3"
+uri = "file://artifacts/novaforge-studios/src/assets/images/portfolio-marketing.png"
+type = "image"
+title = "Marketing Agency Website Preview"
+
+[[generated]]
+id = "PaX2nsihSJIRB_i3ML3GK"
+uri = "file://artifacts/novaforge-studios/src/assets/images/portfolio-local.png"
+type = "image"
+title = "Local Business Landing Page Preview"
