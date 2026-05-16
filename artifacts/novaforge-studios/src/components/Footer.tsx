@@ -43,7 +43,7 @@ export function Footer() {
             <h4 className="text-white font-bold mb-6">Contact</h4>
             <ul className="space-y-4">
               <li>WhatsApp: <a href="https://wa.me/14587870277" className="hover:text-cyan-400 transition-colors">+1 (458) 787-0277</a></li>
-              <li>Instagram: <a href="https://www.instagram.com/novaforgestudios" className="hover:text-cyan-400 transition-colors">@novaforgestudios</a></li>
+              <li>Instagram: <a href="https://www.instagram.com/novaforgestudios_?igsh=MWNvYjQ4dnJvcXlqbQ%3D%3D&utm_source=qr" target="_blank" rel="noreferrer" className="hover:text-cyan-400 transition-colors">@novaforgestudios_</a></li>
             </ul>
           </div>
 

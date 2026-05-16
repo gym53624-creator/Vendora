@@ -14,7 +14,7 @@ export function Instagram() {
           <Button 
             variant="outline" 
             className="border-white/20 hover:bg-white/5 bg-transparent rounded-full px-6"
-            onClick={() => window.open("https://www.instagram.com/novaforgestudios", "_blank")}
+            onClick={() => window.open("https://www.instagram.com/novaforgestudios_?igsh=MWNvYjQ4dnJvcXlqbQ%3D%3D&utm_source=qr", "_blank")}
           >
             <InstaIcon className="w-5 h-5 mr-2" />
             Follow Us
@@ -30,7 +30,7 @@ export function Instagram() {
               viewport={{ once: true }}
               transition={{ duration: 0.4, delay: i * 0.1 }}
               className="aspect-square rounded-xl overflow-hidden relative group cursor-pointer"
-              onClick={() => window.open("https://www.instagram.com/novaforgestudios", "_blank")}
+              onClick={() => window.open("https://www.instagram.com/novaforgestudios_?igsh=MWNvYjQ4dnJvcXlqbQ%3D%3D&utm_source=qr", "_blank")}
             >
               <div className={`w-full h-full bg-gradient-to-br ${
                 ['from-purple-600 to-blue-600', 'from-cyan-500 to-blue-500', 'from-violet-500 to-fuchsia-500', 'from-blue-600 to-indigo-600', 'from-fuchsia-600 to-pink-600', 'from-teal-400 to-cyan-500'][i]
