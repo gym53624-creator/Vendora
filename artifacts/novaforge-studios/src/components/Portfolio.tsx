@@ -10,9 +10,9 @@ import imgDental from "@/assets/images/portfolio-dental.png";
 
 export function Portfolio() {
   const projects = [
-    { title: "Flowblox — Team Collaboration Platform", category: "SaaS / Web App", image: img1, isReal: true },
-    { title: "IgnitePulse — E-commerce Store", category: "E-commerce", image: img2, isReal: true },
-    { title: "Phlox — Electronics Brand", category: "Product & Retail", image: img3, isReal: true },
+    { title: "Flowblox: Team Collaboration Platform", category: "SaaS / Web App", image: img1, isReal: true },
+    { title: "IgnitePulse: E-commerce Store", category: "E-commerce", image: img2, isReal: true },
+    { title: "Phlox: Electronics Brand", category: "Product & Retail", image: img3, isReal: true },
     { title: "Luxury Restaurant Website", category: "Hospitality", image: imgRestaurant, isReal: false },
     { title: "Real Estate Agency", category: "Real Estate", image: imgRealEstate, isReal: false },
     { title: "Dental Clinic Website", category: "Healthcare", image: imgDental, isReal: false },

@@ -5,9 +5,9 @@ export function WhyUs() {
   const features = [
     { icon: <Target className="w-5 h-5" />, title: "Results First", desc: "Every decision we make is tied to one goal: more customers for your business." },
     { icon: <ShieldCheck className="w-5 h-5" />, title: "No Long-Term Lock-ins", desc: "Month-to-month marketing. No 12-month contracts." },
-    { icon: <Zap className="w-5 h-5" />, title: "Fast Turnaround", desc: "Websites live in 3–7 days. Ad campaigns launched in 48 hours." },
-    { icon: <LineChart className="w-5 h-5" />, title: "Full Transparency", desc: "You see every dollar spent and every result earned. No black boxes." },
-    { icon: <HeadphonesIcon className="w-5 h-5" />, title: "Dedicated Support", desc: "Direct WhatsApp access to your team — not a ticket queue." },
+    { icon: <Zap className="w-5 h-5" />, title: "Fast Turnaround", desc: "Websites live in 3 to 7 days. Ad campaigns launched in 48 hours." },
+    { icon: <LineChart className="w-5 h-5" />, title: "Full Transparency", desc: "You see every dollar spent and every result earned. No guesswork." },
+    { icon: <HeadphonesIcon className="w-5 h-5" />, title: "Dedicated Support", desc: "Direct WhatsApp access to your team. No ticket queues." },
     { icon: <DollarSign className="w-5 h-5" />, title: "Affordable", desc: "Premium work at prices that make sense for growing businesses." },
   ];
 

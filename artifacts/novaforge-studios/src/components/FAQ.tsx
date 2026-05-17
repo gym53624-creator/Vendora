@@ -10,7 +10,7 @@ export function FAQ() {
   const faqs = [
     {
       q: "How long does it take to build my website?",
-      a: "Most websites are completed in 3–7 business days depending on complexity."
+      a: "Most websites are completed in 3 to 7 business days depending on complexity."
     },
     {
       q: "Do you redesign existing websites?",
@@ -42,7 +42,7 @@ export function FAQ() {
     },
     {
       q: "How quickly will I see results from ads?",
-      a: "Most clients see measurable results within the first 2–4 weeks. We share clear reports so you always know what's working."
+      a: "Most clients see measurable results within the first 2 to 4 weeks. We share clear reports so you always know what's working."
     }
   ];
 

@@ -46,7 +46,7 @@ export function Hero() {
           transition={{ duration: 0.5, delay: 0.2 }}
           className="text-lg md:text-xl text-white/60 mb-10 max-w-2xl font-light leading-relaxed"
         >
-          Vendora helps local businesses and startups get more customers online — through high-converting websites and performance marketing that actually delivers results.
+          Vendora helps local businesses and startups get more customers online. High-converting websites and performance marketing that actually delivers results.
         </motion.p>
 
         <motion.div

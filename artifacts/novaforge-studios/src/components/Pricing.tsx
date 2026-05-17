@@ -207,9 +207,16 @@ export function Pricing() {
           })}
         </div>
 
-        <p className="text-center text-sm text-white/40 mt-8">
-          Final pricing depends on scope. Contact us for a custom quote.
-        </p>
+        <div className="text-center mt-8 space-y-2">
+          {activeTab === "marketing" && (
+            <p className="text-cyan-400 text-sm font-medium">
+              Trial campaign available for new clients. Ask us how.
+            </p>
+          )}
+          <p className="text-white/40 text-sm">
+            Final pricing depends on scope. Contact us for a custom quote.
+          </p>
+        </div>
       </div>
     </section>
   );
