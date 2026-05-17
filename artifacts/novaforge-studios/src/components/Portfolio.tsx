@@ -1,21 +1,21 @@
 import { motion } from "framer-motion";
 import { ExternalLink } from "lucide-react";
 
+import img1 from "@assets/IMG_7573_1779001264777.jpeg";
+import img2 from "@assets/IMG_7574_1779001264777.jpeg";
+import img3 from "@assets/IMG_7575_1779001264777.jpeg";
 import imgRestaurant from "@/assets/images/portfolio-restaurant.png";
 import imgRealEstate from "@/assets/images/portfolio-realestate.png";
 import imgDental from "@/assets/images/portfolio-dental.png";
-import imgFashion from "@/assets/images/portfolio-fashion.png";
-import imgMarketing from "@/assets/images/portfolio-marketing.png";
-import imgLocal from "@/assets/images/portfolio-local.png";
 
 export function Portfolio() {
   const projects = [
-    { title: "Luxury Restaurant Website", category: "Hospitality", image: imgRestaurant },
-    { title: "Real Estate Agency Website", category: "Real Estate", image: imgRealEstate },
-    { title: "Dental Clinic Website", category: "Healthcare", image: imgDental },
-    { title: "Fashion Brand Store", category: "E-commerce", image: imgFashion },
-    { title: "Marketing Agency Website", category: "B2B Services", image: imgMarketing },
-    { title: "Local Business Landing Page", category: "Local Services", image: imgLocal },
+    { title: "Flowblox — Team Collaboration Platform", category: "SaaS / Web App", image: img1, isReal: true },
+    { title: "IgnitePulse — E-commerce Store", category: "E-commerce", image: img2, isReal: true },
+    { title: "Phlox — Electronics Brand", category: "Product & Retail", image: img3, isReal: true },
+    { title: "Luxury Restaurant Website", category: "Hospitality", image: imgRestaurant, isReal: false },
+    { title: "Real Estate Agency", category: "Real Estate", image: imgRealEstate, isReal: false },
+    { title: "Dental Clinic Website", category: "Healthcare", image: imgDental, isReal: false },
   ];
 
   return (
@@ -54,6 +54,13 @@ export function Portfolio() {
               className="group cursor-pointer block"
             >
               <div className="relative overflow-hidden rounded-2xl aspect-[4/3] mb-4 bg-card border border-white/10">
+                {project.isReal && (
+                  <div className="absolute top-4 left-4 z-20">
+                    <span className="px-3 py-1 text-xs font-semibold uppercase tracking-wider text-black bg-white/90 backdrop-blur-sm rounded-full shadow-lg">
+                      Real Client Work
+                    </span>
+                  </div>
+                )}
                 <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity z-10" />
                 <img 
                   src={project.image} 

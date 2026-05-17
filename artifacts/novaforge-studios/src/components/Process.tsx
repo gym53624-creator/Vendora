@@ -3,10 +3,10 @@ import { PhoneCall, PenTool, CheckSquare, Rocket } from "lucide-react";
 
 export function Process() {
   const steps = [
-    { icon: <PhoneCall className="w-6 h-6" />, title: "Discovery Call", desc: "We understand your business, goals, and brand identity to plan the perfect website." },
-    { icon: <PenTool className="w-6 h-6" />, title: "Design & Build", desc: "Our team crafts a premium, custom design and builds the site with modern tech." },
-    { icon: <CheckSquare className="w-6 h-6" />, title: "Review & Fixes", desc: "You review the site. We make revisions until you're 100% satisfied." },
-    { icon: <Rocket className="w-6 h-6" />, title: "Launch", desc: "Your website goes live, fully optimized and ready to generate leads and sales." },
+    { icon: <PhoneCall className="w-6 h-6" />, title: "Discovery Call", desc: "We learn your business, goals, and budget." },
+    { icon: <PenTool className="w-6 h-6" />, title: "Strategy & Build", desc: "Website design or ad campaign setup tailored to your goals." },
+    { icon: <CheckSquare className="w-6 h-6" />, title: "Review & Launch", desc: "You approve everything before we go live." },
+    { icon: <Rocket className="w-6 h-6" />, title: "Grow & Optimize", desc: "For marketing clients, we continuously improve results." },
   ];
 
   return (

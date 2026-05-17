@@ -9,7 +9,7 @@ export function Instagram() {
         <div className="flex flex-col md:flex-row items-center justify-between mb-12 gap-6 text-center md:text-left">
           <div>
             <h2 className="text-3xl font-bold mb-2 text-white">Follow Our Journey</h2>
-            <p className="text-white/60">@novaforgestudios on Instagram</p>
+            <p className="text-white/60">@vendora on Instagram</p>
           </div>
           <Button 
             variant="outline" 

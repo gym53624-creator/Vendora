@@ -27,7 +27,7 @@ export function Contact() {
   });
 
   const onSubmit = (values: z.infer<typeof formSchema>) => {
-    const text = `Hi NovaForge Studios!%0A%0A*Name:* ${values.name}%0A*Business:* ${values.business}%0A*Phone:* ${values.phone}%0A%0A*Message:* ${values.message}`;
+    const text = `Hi Vendora!%0A%0A*Name:* ${values.name}%0A*Business:* ${values.business}%0A*Phone:* ${values.phone}%0A%0A*Message:* ${values.message}`;
     window.open(`https://wa.me/14587870277?text=${text}`, "_blank");
   };
 
@@ -42,9 +42,9 @@ export function Contact() {
             whileInView={{ opacity: 1, x: 0 }}
             viewport={{ once: true }}
           >
-            <h2 className="text-4xl md:text-6xl font-bold mb-6">Let's Build Your <span className="text-primary">Website</span></h2>
+            <h2 className="text-4xl md:text-6xl font-bold mb-6">Let's Build Your <span className="text-primary">Business</span></h2>
             <p className="text-white/60 text-lg mb-12">
-              Ready to elevate your digital presence? Fill out the form or chat with us directly on WhatsApp to get started immediately.
+              Ready to elevate your digital presence and drive more sales? Fill out the form or chat with us directly on WhatsApp to get started immediately.
             </p>
 
             <div className="space-y-8">
@@ -143,7 +143,7 @@ export function Contact() {
                       <FormLabel className="text-white/80">Project Details</FormLabel>
                       <FormControl>
                         <Textarea
-                          placeholder="Tell us about your business and what kind of website you need..."
+                          placeholder="Tell us about your business and what you need..."
                           className="bg-white/5 border-white/10 focus-visible:ring-primary min-h-[120px] resize-none"
                           {...field}
                           data-testid="textarea-message"

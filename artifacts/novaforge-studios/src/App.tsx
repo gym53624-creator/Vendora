@@ -10,6 +10,7 @@ import { Stats } from "@/components/Stats";
 import { Services } from "@/components/Services";
 import { WhyUs } from "@/components/WhyUs";
 import { Portfolio } from "@/components/Portfolio";
+import { MarketingResults } from "@/components/MarketingResults";
 import { Process } from "@/components/Process";
 import { Pricing } from "@/components/Pricing";
 import { Testimonials } from "@/components/Testimonials";
@@ -31,6 +32,7 @@ function Home() {
         <Services />
         <WhyUs />
         <Portfolio />
+        <MarketingResults />
         <Process />
         <Pricing />
         <Testimonials />

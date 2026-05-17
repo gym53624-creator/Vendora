@@ -11,10 +11,10 @@ export function Footer() {
               <div className="w-6 h-6 rounded bg-gradient-to-br from-primary to-cyan-400 flex items-center justify-center">
                 <div className="w-2 h-2 bg-background rounded-sm" />
               </div>
-              <span className="font-bold text-xl tracking-tight text-white">NovaForge</span>
+              <span className="font-bold text-xl tracking-tight text-white">Vendora</span>
             </a>
             <p className="mb-6 leading-relaxed">
-              We design premium, fast, and conversion-focused websites that help businesses grow and look world-class online.
+              We design premium websites and run high-performing ad campaigns that help businesses grow and look world-class online.
             </p>
           </div>
 
@@ -32,10 +32,10 @@ export function Footer() {
             <h4 className="text-white font-bold mb-6">Services</h4>
             <ul className="space-y-4">
               <li>Business Websites</li>
-              <li>Landing Pages</li>
               <li>E-commerce Stores</li>
               <li>Website Redesign</li>
-              <li>SEO Optimization</li>
+              <li>Meta Ads</li>
+              <li>Google Ads</li>
             </ul>
           </div>
 
@@ -43,14 +43,14 @@ export function Footer() {
             <h4 className="text-white font-bold mb-6">Contact</h4>
             <ul className="space-y-4">
               <li>WhatsApp: <a href="https://wa.me/14587870277" className="hover:text-cyan-400 transition-colors">+1 (458) 787-0277</a></li>
-              <li>Instagram: <a href="https://www.instagram.com/novaforgestudios_?igsh=MWNvYjQ4dnJvcXlqbQ%3D%3D&utm_source=qr" target="_blank" rel="noreferrer" className="hover:text-cyan-400 transition-colors">@novaforgestudios_</a></li>
+              <li>Instagram: <a href="https://www.instagram.com/novaforgestudios_?igsh=MWNvYjQ4dnJvcXlqbQ%3D%3D&utm_source=qr" target="_blank" rel="noreferrer" className="hover:text-cyan-400 transition-colors">@vendora</a></li>
             </ul>
           </div>
 
         </div>
 
         <div className="border-t border-white/10 pt-8 flex flex-col md:flex-row justify-between items-center text-sm gap-4">
-          <p>Copyright © {currentYear} NovaForge Studios. All rights reserved.</p>
+          <p>Copyright © {currentYear} Vendora. All rights reserved.</p>
           <div className="flex gap-6">
             <a href="#" className="hover:text-white transition-colors">Privacy Policy</a>
             <a href="#" className="hover:text-white transition-colors">Terms of Service</a>

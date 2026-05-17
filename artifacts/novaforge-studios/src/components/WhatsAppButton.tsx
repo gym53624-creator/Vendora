@@ -30,7 +30,7 @@ export function WhatsAppButton() {
           className="fixed bottom-6 right-6 z-50 flex flex-col items-end gap-2"
         >
           <div className="bg-white text-black px-4 py-2 rounded-lg text-sm font-semibold shadow-xl hidden md:block">
-            Need a website? Chat with us!
+            Need a website or ads? Chat with us!
             <div className="absolute right-6 -bottom-2 w-4 h-4 bg-white rotate-45 transform" />
           </div>
           <button

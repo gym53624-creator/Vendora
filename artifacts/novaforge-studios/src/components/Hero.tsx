@@ -24,7 +24,7 @@ export function Hero() {
             <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-cyan-400 opacity-75"></span>
             <span className="relative inline-flex rounded-full h-2 w-2 bg-cyan-500"></span>
           </span>
-          Premium Web Design Agency
+          Web Design & Digital Marketing Agency
         </motion.div>
 
         <motion.h1
@@ -33,9 +33,10 @@ export function Hero() {
           transition={{ duration: 0.5, delay: 0.1 }}
           className="text-5xl md:text-7xl lg:text-8xl font-bold tracking-tight mb-6 max-w-4xl"
         >
-          Websites That Turn <br />
+          We Build Websites. <br />
+          We Run Ads. <br />
           <span className="text-transparent bg-clip-text bg-gradient-to-r from-primary to-cyan-400">
-            Visitors Into Customers
+            We Grow Businesses.
           </span>
         </motion.h1>
 
@@ -45,7 +46,7 @@ export function Hero() {
           transition={{ duration: 0.5, delay: 0.2 }}
           className="text-lg md:text-xl text-white/60 mb-10 max-w-2xl font-light leading-relaxed"
         >
-          We design premium, fast, and conversion-focused websites that help businesses grow and look world-class online. Starting at just $500.
+          Vendora helps local businesses and startups get more customers online — through high-converting websites and performance marketing that actually delivers results.
         </motion.p>
 
         <motion.div
@@ -59,7 +60,7 @@ export function Hero() {
             className="h-14 px-8 text-base bg-white text-black hover:bg-white/90 rounded-full group"
             onClick={() => window.open("https://wa.me/14587870277", "_blank")}
           >
-            Get Your Website
+            Start a Project
             <ArrowRight className="ml-2 w-5 h-5 group-hover:translate-x-1 transition-transform" />
           </Button>
           <Button
@@ -81,15 +82,15 @@ export function Hero() {
         >
           <div className="flex items-center gap-2">
             <CheckCircle2 className="w-4 h-4 text-primary" />
-            <span>Fast Delivery</span>
+            <span>Websites from $500</span>
           </div>
           <div className="flex items-center gap-2">
             <CheckCircle2 className="w-4 h-4 text-cyan-400" />
-            <span>Mobile Optimized</span>
+            <span>Ads from $1,000/mo</span>
           </div>
           <div className="flex items-center gap-2">
             <CheckCircle2 className="w-4 h-4 text-primary" />
-            <span>SEO Ready</span>
+            <span>Results in 30 Days</span>
           </div>
         </motion.div>
       </div>

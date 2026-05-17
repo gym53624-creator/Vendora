@@ -5,7 +5,7 @@ import { useEffect } from "react";
 
 export function Testimonials() {
   const testimonials = [
-    { name: "Maria Chen", company: "Golden Garden Restaurant", text: "NovaForge transformed our online presence completely. Our reservations tripled in the first month." },
+    { name: "Maria Chen", company: "Golden Garden Restaurant", text: "Vendora transformed our online presence completely. Our reservations tripled in the first month." },
     { name: "James Rodriguez", company: "Rodriguez Realty Group", text: "They delivered a stunning real estate site in just 5 days. Our leads went through the roof." },
     { name: "Aisha Thompson", company: "Glow Beauty Salon", text: "The most professional team I've worked with. Our booking system is flawless now." },
     { name: "Dr. Michael Park", company: "Bright Smile Dental", text: "Our patient inquiries doubled after the new website launched. Worth every penny." },
@@ -15,6 +15,9 @@ export function Testimonials() {
     { name: "David Washington", company: "WashCo Plumbing", text: "I was skeptical about investing in a website but it paid for itself in 2 weeks." },
     { name: "Elena Dubois", company: "Maison Fleuri", text: "They understood our brand perfectly and delivered beyond our expectations." },
     { name: "Carlos Mendez", company: "TechStart Solutions", text: "Top tier agency. Our conversion rate increased by 340% after the redesign." },
+    { name: "Farida Al-Hassan", company: "Bloom Skincare", text: "Vendora ran our Meta ads for 6 weeks and we 4x'd our online sales. The reporting was crystal clear and results were real." },
+    { name: "Tom Bradley", company: "Bradley's HVAC", text: "Our Google Ads campaign brought in 40 leads in the first month. Best marketing investment we've ever made." },
+    { name: "Natasha Rivera", company: "Luxe Events Co.", text: "We hired Vendora for both our website and ads. Total game changer. Revenue up 60% in 90 days." },
   ];
 
   const [emblaRef, emblaApi] = useEmblaCarousel({ loop: true, dragFree: true });

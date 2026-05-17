@@ -18,8 +18,8 @@ export function Navbar() {
 
   const navLinks = [
     { name: "Services", href: "#services" },
+    { name: "Results", href: "#results" },
     { name: "Portfolio", href: "#portfolio" },
-    { name: "Process", href: "#process" },
     { name: "Pricing", href: "#pricing" },
     { name: "Contact", href: "#contact" },
   ];
@@ -35,7 +35,7 @@ export function Navbar() {
           <div className="w-8 h-8 rounded bg-gradient-to-br from-primary to-cyan-400 flex items-center justify-center transform group-hover:rotate-12 transition-transform duration-300">
             <div className="w-3 h-3 bg-background rounded-sm" />
           </div>
-          <span className="font-bold text-xl tracking-tight text-white">NovaForge</span>
+          <span className="font-bold text-xl tracking-tight text-white">Vendora</span>
         </a>
 
         {/* Desktop Nav */}

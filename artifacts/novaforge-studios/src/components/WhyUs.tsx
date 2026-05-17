@@ -1,14 +1,14 @@
 import { motion } from "framer-motion";
-import { Zap, Diamond, Smartphone, Search, Target, DollarSign } from "lucide-react";
+import { Zap, Target, LineChart, ShieldCheck, HeadphonesIcon, DollarSign } from "lucide-react";
 
 export function WhyUs() {
   const features = [
-    { icon: <Zap className="w-5 h-5" />, title: "Fast Delivery (3–7 Days)", desc: "We launch your high-quality site in days, not months." },
-    { icon: <Diamond className="w-5 h-5" />, title: "Premium Custom Design", desc: "No cheap templates. Bespoke aesthetics for your brand." },
-    { icon: <Smartphone className="w-5 h-5" />, title: "Mobile First Development", desc: "Flawless experience on every device and screen size." },
-    { icon: <Search className="w-5 h-5" />, title: "SEO Optimized Structure", desc: "Built with best practices so customers can find you." },
-    { icon: <Target className="w-5 h-5" />, title: "Conversion Focused Layout", desc: "Strategic design that turns visitors into leads." },
-    { icon: <DollarSign className="w-5 h-5" />, title: "Affordable Premium Pricing", desc: "Agency-level quality starting at just $500." },
+    { icon: <Target className="w-5 h-5" />, title: "Results First", desc: "Every decision we make is tied to one goal: more customers for your business." },
+    { icon: <ShieldCheck className="w-5 h-5" />, title: "No Long-Term Lock-ins", desc: "Month-to-month marketing. No 12-month contracts." },
+    { icon: <Zap className="w-5 h-5" />, title: "Fast Turnaround", desc: "Websites live in 3–7 days. Ad campaigns launched in 48 hours." },
+    { icon: <LineChart className="w-5 h-5" />, title: "Full Transparency", desc: "You see every dollar spent and every result earned. No black boxes." },
+    { icon: <HeadphonesIcon className="w-5 h-5" />, title: "Dedicated Support", desc: "Direct WhatsApp access to your team — not a ticket queue." },
+    { icon: <DollarSign className="w-5 h-5" />, title: "Affordable", desc: "Premium work at prices that make sense for growing businesses." },
   ];
 
   return (
@@ -22,7 +22,7 @@ export function WhyUs() {
             className="lg:w-1/3"
           >
             <h2 className="text-3xl md:text-5xl font-bold mb-6 leading-tight">
-              Why Choose <br/><span className="text-transparent bg-clip-text bg-gradient-to-r from-primary to-cyan-400">NovaForge?</span>
+              Why Businesses Choose <br/><span className="text-transparent bg-clip-text bg-gradient-to-r from-primary to-cyan-400">Vendora</span>
             </h2>
             <p className="text-white/60 text-lg mb-8">
               We don't just build websites. We build powerful digital assets that work 24/7 to grow your business, elevate your brand, and outshine your competitors.

@@ -33,9 +33,9 @@ function Counter({ end, suffix = "", duration = 2 }) {
 
 export function Stats() {
   const stats = [
-    { value: 150, suffix: "+", label: "Websites Built" },
-    { value: 120, suffix: "+", label: "Happy Clients" },
-    { value: 5, suffix: "+", label: "Countries Served" },
+    { value: 1700, suffix: "+", label: "Projects Delivered" },
+    { value: 4, suffix: "", label: "Years in Business" },
+    { value: 500, suffix: "K+", label: "Generated for Clients" },
     { value: 98, suffix: "%", label: "Client Satisfaction" },
   ];
 

@@ -31,6 +31,18 @@ export function FAQ() {
     {
       q: "Why should I invest in a professional website?",
       a: "Your website is your 24/7 salesperson. A professional site builds trust and converts visitors into paying customers."
+    },
+    {
+      q: "Do you manage Facebook and Instagram ads?",
+      a: "Yes. We set up, manage, and optimize Meta ad campaigns for businesses across all industries. You approve every ad before it goes live."
+    },
+    {
+      q: "What's the minimum ad budget you recommend?",
+      a: "We recommend at least $500/month in ad spend on top of our management fee to see meaningful results."
+    },
+    {
+      q: "How quickly will I see results from ads?",
+      a: "Most clients see measurable results within the first 2–4 weeks. We share clear reports so you always know what's working."
     }
   ];
 
